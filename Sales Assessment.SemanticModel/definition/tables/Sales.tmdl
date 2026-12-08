@@ -1,15 +1,6 @@
 table Sales
 	lineageTag: cdcdfaad-9cb6-4b6c-9006-0bc9f72af808
 
-	column So_Date
-		dataType: dateTime
-		formatString: General Date
-		lineageTag: f47659a3-cc97-4e2a-99bf-38ebb2ccab2a
-		summarizeBy: none
-		sourceColumn: So_Date
-
-		annotation SummarizationSetBy = Automatic
-
 	column So_Nbr
 		dataType: string
 		lineageTag: cad5c582-ae6b-447e-a029-6d2137d021f3
@@ -26,48 +17,11 @@ table Sales
 
 		annotation SummarizationSetBy = Automatic
 
-	column Cust_Nbr
-		dataType: string
-		lineageTag: a453a317-d477-4750-b587-216d24b4a463
-		summarizeBy: none
-		sourceColumn: Cust_Nbr
-
-		annotation SummarizationSetBy = Automatic
-
-	column Qty
-		dataType: int64
-		formatString: 0
-		lineageTag: 727f7ca0-1e74-4965-8e0d-2785c5c5dff1
-		summarizeBy: sum
-		sourceColumn: Qty
-
-		annotation SummarizationSetBy = Automatic
-
-	column 'Sales Amount'
-		dataType: double
-		lineageTag: cfefa131-1d26-4107-a67f-99769d334e94
-		summarizeBy: sum
-		sourceColumn: Sales Amount
-
-		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
 	column Cost
 		dataType: double
 		lineageTag: 5e86e967-e391-4bc6-9772-bd2f10211304
 		summarizeBy: sum
 		sourceColumn: Cost
-
-		annotation SummarizationSetBy = Automatic
-
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
-	column Discount
-		dataType: double
-		lineageTag: ba9c5fd6-2ed4-494b-bbea-d06c14654a16
-		summarizeBy: sum
-		sourceColumn: Discount
 
 		annotation SummarizationSetBy = Automatic
 
@@ -83,20 +37,245 @@ table Sales
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
+	column Inv_So_Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 0ce4d00d-a374-4ab1-88b1-ae852333b100
+		summarizeBy: none
+		sourceColumn: Inv_So_Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Cust_Name
+		dataType: string
+		lineageTag: 68b58e61-14ee-4e06-a6b9-0033332c8037
+		summarizeBy: none
+		sourceColumn: Cust_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Cust_State
+		dataType: string
+		lineageTag: 477181dd-c135-4e89-994a-8f422f4480d7
+		summarizeBy: none
+		sourceColumn: Cust_State
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: 39e9ddc6-57ad-4040-beb5-8e81362ad14c
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column Class_Data
+		dataType: string
+		lineageTag: da7af920-23c9-4a42-82ad-04a08988eca4
+		summarizeBy: none
+		sourceColumn: Class_Data
+
+		annotation SummarizationSetBy = Automatic
+
+	column Class_Desc
+		dataType: string
+		lineageTag: 41cb3486-1ee1-4e44-88a9-3adc27795531
+		summarizeBy: none
+		sourceColumn: Class_Desc
+
+		annotation SummarizationSetBy = Automatic
+
+	column Log_Size
+		dataType: string
+		lineageTag: 79593ea0-3ad2-4604-a103-0a4ef6614c30
+		summarizeBy: none
+		sourceColumn: Log_Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales_Code_S
+		dataType: string
+		lineageTag: 7d4a93b9-598f-42b5-a79e-8066c8739186
+		summarizeBy: none
+		sourceColumn: Sales_Code_S
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales_Code
+		dataType: string
+		lineageTag: f34e30e1-106e-432f-be54-fc326a2efb0a
+		summarizeBy: none
+		sourceColumn: Sales_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Prod_Type_S
+		dataType: string
+		lineageTag: 01a6d1f6-7f3b-4d39-8754-4ced122e5aa2
+		summarizeBy: none
+		sourceColumn: Prod_Type_S
+
+		annotation SummarizationSetBy = Automatic
+
+	column Prod_Type
+		dataType: string
+		lineageTag: c4668f5c-af44-430a-9f9e-18da0caaba6e
+		summarizeBy: none
+		sourceColumn: Prod_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Style_Type_S
+		dataType: string
+		lineageTag: 51d5e1bc-815e-42da-bfb7-e65cb870a3de
+		summarizeBy: none
+		sourceColumn: Style_Type_S
+
+		annotation SummarizationSetBy = Automatic
+
+	column Style_Type
+		dataType: string
+		lineageTag: 47e9722b-c2cd-44f8-a1da-219c2500bb7a
+		summarizeBy: none
+		sourceColumn: Style_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gas_Type_S
+		dataType: string
+		lineageTag: 892a5e4d-d3ea-4940-90e5-f46325198cad
+		summarizeBy: none
+		sourceColumn: Gas_Type_S
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gas_Type
+		dataType: string
+		lineageTag: b89bd891-1ab9-4244-8574-b58824166971
+		summarizeBy: none
+		sourceColumn: Gas_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unit_Type_S
+		dataType: string
+		lineageTag: e8f24f55-4543-4578-8510-44685fa59ded
+		summarizeBy: none
+		sourceColumn: Unit_Type_S
+
+		annotation SummarizationSetBy = Automatic
+
+	column Unit_Type
+		dataType: string
+		lineageTag: af786399-a767-4ef1-828f-9ccfecc4d97d
+		summarizeBy: none
+		sourceColumn: Unit_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Log
+		dataType: string
+		lineageTag: 51cbf932-9680-4d83-8c7b-759ce032e9b6
+		summarizeBy: none
+		sourceColumn: Log
+
+		annotation SummarizationSetBy = Automatic
+
+	column Backburner
+		dataType: string
+		lineageTag: 56834663-296f-4045-a600-42f2f5f35414
+		summarizeBy: none
+		sourceColumn: Backburner
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bb
+		dataType: string
+		lineageTag: ae1be160-b7af-4145-9afa-e01fd67749a7
+		summarizeBy: none
+		sourceColumn: Bb
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vent_Hood_Size
+		dataType: string
+		lineageTag: 7512a6ea-eb9c-4103-baf7-6b8c04931ffa
+		summarizeBy: none
+		sourceColumn: Vent_Hood_Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vent_Hood
+		dataType: string
+		lineageTag: 16ab93ad-cdaa-4992-8264-887ad6101bce
+		summarizeBy: none
+		sourceColumn: Vent_Hood
+
+		annotation SummarizationSetBy = Automatic
+
+	column FM_Grill_Size
+		dataType: string
+		lineageTag: ccdc70e4-dcc0-4bd5-b50f-2ed33adafb9c
+		summarizeBy: none
+		sourceColumn: FM_Grill_Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column AOG_Grill_Size
+		dataType: string
+		lineageTag: d9525583-d4ed-4a1b-a9b8-86d363fe2efa
+		summarizeBy: none
+		sourceColumn: AOG_Grill_Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column Log_Style
+		dataType: string
+		lineageTag: 7e9509c9-cb99-4204-8e34-962316573657
+		summarizeBy: none
+		sourceColumn: Log_Style
+
+		annotation SummarizationSetBy = Automatic
+
+	column Side_Burner
+		dataType: string
+		lineageTag: 7fbc68cc-01e5-444d-b6cf-bf9180335045
+		summarizeBy: none
+		sourceColumn: Side_Burner
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ef4fb79-dff5-48b2-9546-c167b7a9dd3d
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Sales
+		dataType: double
+		lineageTag: 5319b7b1-d5f0-4e82-b14e-2708b645a2db
+		summarizeBy: sum
+		sourceColumn: Sales
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
 	partition Sales = m
 		mode: import
 		source =
 				let
-				    Source = Sql.Databases("RHP-D-FWKKK74\SQLPBI"),
-				    ReportPBI = Source{[Name="ReportPBI"]}[Data],
-				    dbo_vw_SOD = ReportPBI{[Schema="dbo",Item="vw_SOD"]}[Data],
-				    #"Renamed Ln_Del_Qty,Ln_del_Ext_Price" = Table.RenameColumns(dbo_vw_SOD,{{"Ln_Del_Qty", "Qty"}, {"Ln_Del_Ext_Price", "Sales Amount"}}),
-				    #"Added Column Cost" = Table.AddColumn(#"Renamed Ln_Del_Qty,Ln_del_Ext_Price", "Cost", each [Last_Bk_Cost] * [Qty]),
-				    #"Added Column Discount" = Table.AddColumn(#"Added Column Cost", "Discount", each [Trade_Disc_Amount] * [Qty]),
-				    #"Added Profit" = Table.AddColumn(#"Added Column Discount", "Profit", each [Sales Amount] - [Cost]),
-				    #"Removed Columns ID,Trade_Disc_Amount,Last_Bk_Cost" = Table.RemoveColumns(#"Added Profit",{"ID", "Trade_Disc_Amount", "Last_Bk_Cost"}),
-				    #"Removed 0 on Sales Amount" = Table.SelectRows(#"Removed Columns ID,Trade_Disc_Amount,Last_Bk_Cost", each ([Sales Amount] <> 0)),
-				    #"Changed Type" = Table.TransformColumnTypes(#"Removed 0 on Sales Amount",{{"Cost", type number}, {"Discount", type number}, {"Profit", type number}, {"So_Date", type datetime}})
+				    Source = Sql.Databases("RHP-D-FWKKK74\SQLM2K"),
+				    ReportPBI = Source{[Name="DBM2K"]}[Data],
+				    dbo_vw_SOD = ReportPBI{[Schema="dbo",Item="vw_Sales_Analysis"]}[Data],
+				    #"Added Profit" = Table.AddColumn(dbo_vw_SOD, "Profit", each [Sales] - [Cost]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Added Profit",{{"Profit", type number}})
 				in
 				    #"Changed Type"
 

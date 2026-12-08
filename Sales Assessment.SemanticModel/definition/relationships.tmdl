@@ -1,4 +1,4 @@
-relationship 2cb05ea3-45ae-649a-e523-bfd9aba92c20
-	fromColumn: Sales.So_Date
+relationship 6984a9fe-4b48-4f43-66ac-71eda29a293e
+	fromColumn: Sales.Inv_So_Date
 	toColumn: DateTable.Date
 

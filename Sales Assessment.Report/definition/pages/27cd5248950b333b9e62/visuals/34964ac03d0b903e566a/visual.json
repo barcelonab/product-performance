@@ -3,10 +3,10 @@
   "name": "34964ac03d0b903e566a",
   "position": {
     "x": 0,
-    "y": 84.577114427860693,
+    "y": 61.180382377389861,
     "z": 0,
-    "height": 343.28358208955223,
-    "width": 476.3681592039801
+    "height": 938.98586866167921,
+    "width": 637.07398171238572
   },
   "visual": {
     "visualType": "tableEx",
@@ -41,8 +41,8 @@
                 }
               },
               "queryRef": "_measures.Total Sales",
-              "nativeQueryRef": "Total Sales",
-              "displayName": "2025 Sales"
+              "nativeQueryRef": "Sales CY",
+              "displayName": "Sales CY"
             },
             {
               "field": {
@@ -56,8 +56,8 @@
                 }
               },
               "queryRef": "_measures.Last Year Sales",
-              "nativeQueryRef": "2024 Sales",
-              "displayName": "2024 Sales"
+              "nativeQueryRef": "Sales LY YTD",
+              "displayName": "Sales LY YTD"
             },
             {
               "field": {
@@ -102,7 +102,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "145.49035428766408D"
+                  "Value": "193.29066405240738D"
                 }
               }
             }
@@ -116,7 +116,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "99.26579080462143D"
+                  "Value": "136.4533473024291D"
                 }
               }
             }
@@ -130,7 +130,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "116.71207491262331D"
+                  "Value": "151.37454421546977D"
                 }
               }
             }
@@ -144,7 +144,7 @@
             "value": {
               "expr": {
                 "Literal": {
-                  "Value": "94.64050150067192D"
+                  "Value": "126.65104959121089D"
                 }
               }
             }
@@ -231,6 +231,99 @@
             }
           }
         }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "backColorSecondary": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#EAF2FA'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "grid": [
+        {
+          "properties": {
+            "gridHorizontalColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            },
+            "gridVertical": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "gridVerticalColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": 0.6
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "drillFilterOtherVisuals": true
@@ -249,94 +342,7 @@
             "Property": "Part_Nbr"
           }
         },
-        "type": "TopN",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "subquery",
-              "Expression": {
-                "Subquery": {
-                  "Query": {
-                    "Version": 2,
-                    "From": [
-                      {
-                        "Name": "s",
-                        "Entity": "Sales",
-                        "Type": 0
-                      },
-                      {
-                        "Name": "_",
-                        "Entity": "_measures",
-                        "Type": 0
-                      }
-                    ],
-                    "Select": [
-                      {
-                        "Column": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Source": "s"
-                            }
-                          },
-                          "Property": "Part_Nbr"
-                        },
-                        "Name": "field"
-                      }
-                    ],
-                    "OrderBy": [
-                      {
-                        "Direction": 2,
-                        "Expression": {
-                          "Measure": {
-                            "Expression": {
-                              "SourceRef": {
-                                "Source": "_"
-                              }
-                            },
-                            "Property": "Total Sales"
-                          }
-                        }
-                      }
-                    ],
-                    "Top": 15
-                  }
-                }
-              },
-              "Type": 2
-            },
-            {
-              "Name": "s",
-              "Entity": "Sales",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "s"
-                          }
-                        },
-                        "Property": "Part_Nbr"
-                      }
-                    }
-                  ],
-                  "Table": {
-                    "SourceRef": {
-                      "Source": "subquery"
-                    }
-                  }
-                }
-              }
-            }
-          ]
-        }
+        "type": "TopN"
       },
       {
         "name": "739742e191a11499ce03",
@@ -380,7 +386,7 @@
                     [
                       {
                         "Literal": {
-                          "Value": "2025L"
+                          "Value": "2026L"
                         }
                       }
                     ]

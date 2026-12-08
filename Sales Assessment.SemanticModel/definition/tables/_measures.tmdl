@@ -1,17 +1,24 @@
 table _measures
 	lineageTag: a4d25094-9fa6-40f6-b72c-fa3988e2f19b
 
-	measure 'Total Sales' = SUM(Sales[Sales Amount])
+	measure 'Total Sales' = SUM(Sales[Sales])
+		formatString: \$#,0.###############;(\$#,0.###############);\$#,0.###############
 		lineageTag: b0f6a7c7-5736-45b6-92e6-fadc336e57a7
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
-
-	measure 'Last Year Sales' =
+	measure 'Last Year Sales' = ```
 			
-			CALCULATE([Total Sales], SAMEPERIODLASTYEAR(DateTable[Date]))
+			VAR _lastYearSale = CALCULATE([Total Sales], 
+			                               DateTable[Date] >= DATE(YEAR(TODAY()) - 1, 1, 1),
+			                               DateTable[Date] <= DATE(YEAR(TODAY()) - 1, MONTH(TODAY()), DAY(TODAY()))
+			                            )
+			
+			RETURN
+			COALESCE(_lastYearSale, 0)
+			```
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
 		lineageTag: 1e3fab58-1fe9-4e79-913e-6aa1bb34da8d
 
-		annotation PBI_FormatHint = {"isGeneralNumber":true}
+		annotation PBI_FormatHint = {"currencyCulture":"en-US"}
 
 	measure '2025 - 2024 Difference' = [Total Sales] - [Last Year Sales]
 		lineageTag: 435b5d22-e2c2-438b-8f0a-88e20d234fa1
@@ -25,7 +32,7 @@ table _measures
 
 		annotation PBI_FormatHint = {"isGeneralNumber":true}
 
-	measure NewYear = YEAR(MAX(Sales[So_Date])) + 1
+	measure NewYear = YEAR(MAX(Sales[Inv_So_Date])) + 1
 		formatString: 0
 		lineageTag: 6466c710-f2cc-4f41-a82b-f0668b8835f9
 

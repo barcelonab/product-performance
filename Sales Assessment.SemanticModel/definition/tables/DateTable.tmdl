@@ -42,7 +42,7 @@ table DateTable
 		mode: import
 		source = ```
 				
-				VAR _cal = CALENDAR(MIN(Sales[So_Date]), MAX(Sales[So_Date]))
+				VAR _cal = CALENDAR(MIN(Sales[Inv_So_Date]), MAX(Sales[Inv_So_Date]))
 				
 				RETURN
 				    ADDCOLUMNS(_cal,

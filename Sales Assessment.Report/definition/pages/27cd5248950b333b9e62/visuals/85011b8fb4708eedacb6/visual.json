@@ -2,15 +2,15 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
   "name": "85011b8fb4708eedacb6",
   "position": {
-    "x": 476.3681592039801,
-    "y": 60.945273631840791,
+    "x": 655.694098088113,
+    "y": 61.180382377389861,
     "z": 7,
-    "height": 465.17412935323381,
-    "width": 1123.1343283582089,
+    "height": 938.98586866167921,
+    "width": 944.305901911887,
     "tabOrder": 7
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "clusteredBarChart",
     "query": {
       "queryState": {
         "Category": {
@@ -46,8 +46,8 @@
                 }
               },
               "queryRef": "_measures.Total Sales",
-              "nativeQueryRef": "2025 Sales",
-              "displayName": "2025 Sales"
+              "nativeQueryRef": "Sales CY",
+              "displayName": "Sales CY"
             },
             {
               "field": {
@@ -61,8 +61,8 @@
                 }
               },
               "queryRef": "_measures.Last Year Sales",
-              "nativeQueryRef": "2024 Sales",
-              "displayName": "2024 Sales"
+              "nativeQueryRef": "Sales LY YTD",
+              "displayName": "Sales LY YTD"
             }
           ]
         }
@@ -94,6 +94,18 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
                 }
               }
             }
@@ -133,7 +145,7 @@
             "labelDisplayUnits": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "1D"
                 }
               }
             },
@@ -146,6 +158,20 @@
                       "Percent": 0
                     }
                   }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -181,6 +207,24 @@
             "metadata": "_measures.Total Sales"
           }
         }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -190,7 +234,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Sales: 2025 vs 2024'"
+                  "Value": "'Sales: Current Year vs Last Year YTD'"
                 }
               }
             },
@@ -311,34 +355,6 @@
         }
       },
       {
-        "name": "003a1d47803460b8d163",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_measures"
-              }
-            },
-            "Property": "Total Sales"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "58736bc341d813beee97",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_measures"
-              }
-            },
-            "Property": "Last Year Sales"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
         "name": "c806a63f40016d042413",
         "field": {
           "Column": {
@@ -391,6 +407,34 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "a5dafc888a6f7538bd57",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_measures"
+              }
+            },
+            "Property": "Total Sales"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "904ae439405db40a81a9",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_measures"
+              }
+            },
+            "Property": "Last Year Sales"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }
